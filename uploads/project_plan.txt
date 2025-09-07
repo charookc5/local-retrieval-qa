@@ -1,0 +1,22 @@
+﻿Project Title: AI-powered Document Assistant
+
+
+Overview:
+This project aims to build a minimal viable product (MVP) that allows users to upload documents and ask questions about them. The system uses LangChain, FastAPI, and OpenAI models to provide answers.
+
+
+Timeline:
+- Week 1: Set up environment and dependencies
+- Week 2: Build ingestion pipeline
+- Week 3: Implement retrieval-based question answering
+- Week 4: Add evaluation and improvements
+
+
+Team:
+- A: Backend developer
+- B: Machine Learning engineer
+- C: Project Manager
+
+
+Notes:
+The main focus is on simplicity and fast iteration, not production scalability.
